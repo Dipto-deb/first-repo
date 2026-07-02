@@ -1,0 +1,620 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(18, 30, 201, 0.856);
+    padding: 25px;
+}
+.navbar h1{
+    color: white;
+}
+ul{
+    display: flex;
+}
+
+.navbar > ul > li > a{
+text-decoration: none;
+color: rgb(255, 255, 255);
+font-size: 20px;
+margin: 0px 15px;
+
+}
+.navbar > ul > li{
+    list-style: none;
+
+}
+    /* hero area code start hare */
+#hero_area{   
+    text-align: center;
+    height: 76vh;
+    padding-top: 145px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.274), rgba(0, 0, 0, 0.329) ) ,url('image/web header.jpg');
+    background-position: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.header_contianer > h1{
+    background-color: #1104ce67;
+    width: 500px;
+    margin: 29px auto;
+    font-size: 50px; 
+    padding: 15px 30px;
+    border-radius: 20px;
+    color: aliceblue;
+}
+.header_contianer > button{
+    margin-top: 20px;
+    padding: 5px;
+    font-size: 20px;
+    border: 2px solid white;
+    border-radius: 15px;
+    background-color: rgba(54, 54, 209, 0.911);
+    cursor: pointer;
+    transition: .7s;
+}
+.header_contianer > button:hover{
+background-color: rgba(0, 0, 0, 0.288);
+color: rgb(252, 252, 252);
+box-shadow: 1px  1px 5px white;
+}
+.icon{    
+    font-size: 45px;
+    margin-top: 12px;
+    padding: 20px;
+}
+.icon > a{
+    color: white;
+    text-decoration: none;
+    background-color: rgba(48, 48, 170, 0.753);
+    transition: .5s;
+    font-size: 30px;
+    padding:10px;
+    border: 2px solid ;
+    border-radius: 30px;
+
+}
+.icon > a:hover{
+    background-color: black;
+}
+
+/* Main area code start here */
+#sec_one{
+    display: flex;
+    text-align: center;
+    width: 1100px;
+    margin: 150px auto;
+}
+
+.learn_pragraming{
+ border-radius: 15px;
+ padding: 30PX 20px;
+ margin:0px 15px ;
+ transition: 0.7s;
+}
+.learn_pragraming:hover{
+box-shadow: 3px 3px 20px black;
+}
+
+.i{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.h{
+    margin-bottom: 10px;
+}
+/* section 2 code start here */
+#main_div{
+    margin: auto auto;
+}
+.h2{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.sec_2{
+    display: flex;
+    width: 1800px;
+    margin: 35px auto;
+    margin-top: 40px;
+}
+#section{
+    width: 570px;
+    padding: 30px 40px;
+    margin-left: 150px;
+    margin-top: 50px;
+    border-radius: 20px;
+    transition: 0.8s;
+
+}
+#section:hover{
+    box-shadow: 3px 3px 20px black;
+}
+
+#section > h2{
+    font-size: 40px;
+    color: #822614;
+}
+  
+#section > h4{
+    font-size: 25px;
+    padding: 30px 10px;
+}
+#section > p{
+    line-height: 24px;
+    font-size: larger;
+}
+.img{
+    margin-left: 300px;
+    border-radius: 15px;
+    transition: 0.8s;
+
+}
+
+.h2 > h2{
+    width: 300px;
+    margin: auto auto;
+    margin-bottom: 150px;
+    transition: 0.4s;
+    border-radius: 15px;
+}
+.h2 > h2:hover{
+    font-size: 50px;
+    box-shadow: 2px 2px 7px black;
+}
+
+#section > button{
+margin:20px 12pc;
+font-size: 20px;
+padding:  5px 15px;
+border: none;
+border-radius: 5px;
+color: aliceblue;
+background-color: rgb(25, 25, 180);
+transition: 0.5s;
+}
+
+#section > button:hover{
+    background-color: #822614;
+    box-shadow:3px 3px 5px #822614  ;
+    font-size:22px;
+}
+
+ /* 3rd section code start here */
+
+ .start{
+    text-align: center;
+    margin: 5pc;
+ }
+.start > h2{
+    font-size: 40px;
+    padding: 10px;
+}
+.start > h4{
+    color: gray;
+    letter-spacing: 5px;
+}
+
+#main_id{
+    width: 1200px;
+    margin: 0px auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap: 25px;
+}
+
+.child{
+    text-align: center;
+    padding: 30px 20px ;
+    background-color: hwb(34 84% 2%);
+    border-radius: 5px;
+    transition:0.5s;
+
+}
+.child:hover{
+    box-shadow: 5px 5px 15px black;
+}
+.child > h3{
+    padding: 10px;
+   
+
+}
+.child > a{
+    text-decoration: none;
+    font-size: 40px;
+    color: #822614;
+}
+
+/* 4th code start here */
+
+
+.margin{
+    margin-top: 13pc;
+    margin-bottom: 5pc;
+    text-align: center;
+    font-size: 30px;
+    color: #822614;
+}
+.sec_4{
+    display: flex;
+    justify-content: space-between;
+    width: 1100px;
+    margin: auto auto;
+}
+.Js{
+    width: 320px;
+}
+.Js > img{
+    max-width: 100%;
+    border-radius:8px
+}
+.sec_4 h4{
+font-size: 25px;
+padding: 15px;
+}
+
+.box{
+    width: 320px;
+    height: 650px;
+    text-align: center;
+    margin-bottom: 10pc;
+    box-shadow: 7px 7px 20px gray;
+    border-radius: 15px;
+}
+
+.sec_4 p {
+line-height: 20px;
+text-align: center;
+}
+.span{
+    font-size: 30px;
+    padding:30px 2px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.paragrap{
+    border-top: 1px dashed gray;
+    border-bottom: 1px dashed gray;
+    margin: 20px 25px;
+    padding: 15px 0;
+    font-size: 18px;
+    
+}
+
+.box  button{
+    text-align: center;
+    margin: 20px 0;
+    padding: 5px 30px;
+    font-size: 15px;
+    border: 2px solid #11111111 ;
+    border-radius: 5px;
+}
+
+.cc{
+    background-color: #d33b1d;
+    transition: 0.5s;
+}
+.cc:hover{
+    background-color: white;
+    
+}
+
+.mouth{
+    color: gray;
+}
+
+.link a{
+text-decoration: none;
+font-size: 15px;
+}
+
+
+/* 5th section code start here */
+
+.happy{
+    text-align: center;
+    margin-top: 10pc;
+    margin-bottom: 10pc;
+}
+
+.happy h2{
+    font-size: 40px;
+    
+}
+.happy h4{
+    color: gray;
+    letter-spacing: 4px;
+}
+
+ 
+.mainarea{
+    background-color: antiquewhite;
+    height: 1000px;
+}
+#sec_5{
+    margin: 0px auto;
+    margin-top: 10pc;
+    margin-bottom: 5px;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    width: 1200px;
+    height: 500px;
+    padding: 30px 15px;
+}
+.cart{
+    display: flex;
+    text-align: center;
+    background-color: #1104ce67;
+    padding: 20px;
+    margin: 20px;
+    height: 150px;
+    border-radius: 15px;
+}
+.testi img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    padding: 15px
+}
+
+/* 6th section code start here */
+ .RCB{
+    text-align: center;
+    margin-top: 20pc;
+    font-size: 40px;
+    color: gray;
+ }
+#sec_6{
+    width: 1000px;
+    display: flex;
+    margin: 15pc auto;
+    padding: 8pc;
+    justify-content: space-between;
+}
+.prefer_box{
+    text-align: center;
+    font-size: 40px;
+    color: white;
+}
+.prefer_box h3{
+ padding: 20px 0px;
+}
+.prefer_box p{
+ font-size: 25px;
+}
+.prefer_box i{
+    font-size: 470px;
+    color: blue;
+}
+.index{
+    background-image: url("image/parallax copy.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* 7th section code start here */
+
+.main_class{
+    text-align: center;
+}
+.main_class h2{
+    font-size: 50px;
+}
+.main_class h4{
+    font-size: 20px;
+    color: gray;
+    letter-spacing: 6px;
+    /* margin-bottom: 4pc; */
+}
+#sec_7{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    width: 1300px;
+    /* background-color: #d33b1d; */
+    text-align: center;
+    margin: 5pc auto;
+    padding: 60px 10px;
+}
+ .border_aglin{
+    position: relative;
+ }
+
+.blog-icon{
+    position: absolute;
+    top:0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    font-size: 50px;
+    color: azure;
+    opacity: 0;
+    transition: 0.7s;
+}
+.blog-icon:hover{
+    opacity: 1;
+    font-size: 20px;
+    background-color: rgba(0, 0, 0, 0.37);
+    width: 380px;
+}
+
+.blog-icon h3{
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.box_7 img{
+width: 380px;
+height: 280px;
+}
+.box_7{
+    margin-bottom: 30px;
+}
+.box_7 p{
+    color: gray;
+    letter-spacing: 2px;
+}
+
+ /* 8th section code start here */ 
+.input_name{
+    display: flex;
+    padding: 20;
+}
+.sec_8{
+    display: flex;
+    background-color: #eaecf0;
+    width: 1000px;
+    height: 400px;
+    margin: auto auto;
+    margin-bottom: 2pc;
+    margin-top: 7pc;
+}
+.form_name{
+    width: 500px;
+    padding: 40px;
+}
+.padding{
+    padding: 7px;
+    /* margin-bottom: 5px; */
+     border-radius: 10px;
+     border: none;
+
+}
+.contibute{
+    margin-left: 50px;
+
+}
+.document{
+    margin-top: 20px;
+
+    
+}
+.pad{
+    width: 30pc;
+    padding: 9px;
+     border-radius: 10px;
+     border: none;
+
+}
+.olive{
+    margin-top:20px ;
+
+}
+.person{
+    margin-top: 20px;
+    font-size: 20px;
+    width: 100px;
+    height: 35px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(72, 72, 238);
+    color: #eaecf0;
+}
+.text_div{
+    border: none;
+    border-radius: 10px;
+}
+
+.nav_ver_class{
+    display: flex;
+    justify-content: space-between;
+    width: 1000px;
+    margin: auto auto;
+    text-align: center;
+}
+.hello{
+    font-weight: bold;
+}
+.hantto {
+    font-size: 30px;
+    margin-bottom: 15pc;
+}
+.hantto p{
+    font-size: 20px;
+    margin-top: 10px;
+}
+.hantto i{
+    color: #d33b1d;
+    background-color: blue;
+}
+
+
+/* footer section code start here */
+
+.air_cooler{
+    width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    /* text-align: center; */
+    margin: auto auto;
+}
+.colum_row{
+    width: 250px;
+}
+.airplane{
+    padding: 15px 0px;
+}
+.angle{
+    padding: 25px 0px;
+}
+.area_content{
+    padding: 7px 0px;
+}
+#footer_contener{
+    background-color: #822614;
+    color: #eaecf0;
+    height: 550px;
+    padding: 50px 0px;
+}
+.ubar{
+    padding: 12px 0px;
+}
+
+.paper{
+    padding: 10px 0px;
+    color: grey;
+}
+.comment{
+    display: flex;
+    font-size: 18px;
+}
+.opacity{
+    color: gray;
+}
+
+.last_nav{
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+    margin: auto auto;
+    margin-top: 70px;
+    color: grey;
+}
+.font_size{
+    border-top: 2px solid gray;
+    width: 1200px;
+    margin: 25px auto;
+}
+
+.copy{
+
+    /* margin: auto auto; */
+    text-align: center;
+    margin-top: 50px;
+    font-size: 20px;
+    opacity: 0.8;
+}
